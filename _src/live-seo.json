@@ -1,0 +1,1014 @@
+{
+ "b/72-house/": {
+  "title": "72 House & Cafe, Soi Sukhumvit 95/1, Bang Chak",
+  "desc": "Ground-floor café with four guest rooms above: a penthouse, two family rooms and a single. No. 72, Soi 95/1, near BTS Bang Chak, Bangkok.",
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "CafeOrCoffeeShop",
+     "name": "72 House & Cafe",
+     "url": "https://mickeykit8-spec.github.io/bangchak/b/72-house/",
+     "description": "Ground-floor café with four guest rooms above: a penthouse, two family rooms and a single",
+     "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "No. 72, Soi 95/1",
+      "addressLocality": "Bang Chak, Phra Khanong",
+      "addressRegion": "Bangkok",
+      "postalCode": "10260",
+      "addressCountry": "TH"
+     },
+     "telephone": "+66 63 187 9655"
+    },
+    {
+     "@type": "BreadcrumbList",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://mickeykit8-spec.github.io/bangchak/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Businesses",
+       "item": "https://mickeykit8-spec.github.io/bangchak/businesses/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "72 House & Cafe",
+       "item": "https://mickeykit8-spec.github.io/bangchak/b/72-house/"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "b/ajar-hostel/": {
+  "title": "AJAR Hostel, Soi Sukhumvit 95/1, Bang Chak",
+  "desc": "Hostel, about 3 minutes on foot to the BTS. No. 84, Soi 95/1, near BTS Bang Chak, Bangkok.",
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "LodgingBusiness",
+     "name": "AJAR Hostel",
+     "url": "https://mickeykit8-spec.github.io/bangchak/b/ajar-hostel/",
+     "description": "Hostel, about 3 minutes on foot to the BTS",
+     "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "No. 84, Soi 95/1",
+      "addressLocality": "Bang Chak, Phra Khanong",
+      "addressRegion": "Bangkok",
+      "postalCode": "10260",
+      "addressCountry": "TH"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://mickeykit8-spec.github.io/bangchak/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Businesses",
+       "item": "https://mickeykit8-spec.github.io/bangchak/businesses/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "AJAR Hostel",
+       "item": "https://mickeykit8-spec.github.io/bangchak/b/ajar-hostel/"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "b/asa-matcha/": {
+  "title": "Matcha by Asa Matcha, Soi Sukhumvit 95/1, Bang Chak",
+  "desc": "Matcha drinks, desserts and bakes. No. 55, inside a beauty studio, near BTS Bang Chak, Bangkok.",
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "CafeOrCoffeeShop",
+     "name": "Matcha by Asa Matcha",
+     "url": "https://mickeykit8-spec.github.io/bangchak/b/asa-matcha/",
+     "description": "Matcha drinks, desserts and bakes",
+     "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "No. 55, inside a beauty studio",
+      "addressLocality": "Bang Chak, Phra Khanong",
+      "addressRegion": "Bangkok",
+      "postalCode": "10260",
+      "addressCountry": "TH"
+     },
+     "telephone": "+66 98 904 4264"
+    },
+    {
+     "@type": "BreadcrumbList",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://mickeykit8-spec.github.io/bangchak/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Businesses",
+       "item": "https://mickeykit8-spec.github.io/bangchak/businesses/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Matcha by Asa Matcha",
+       "item": "https://mickeykit8-spec.github.io/bangchak/b/asa-matcha/"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "b/bang-chak-market/": {
+  "title": "Bang Chak Market (ตลาดบางจาก), Soi Sukhumvit 95/1, Bang Chak",
+  "desc": "Cooked food, fruit and snacks; the neighbourhood's main market. About 1 minute from BTS exit 1, near BTS Bang Chak, Bangkok.",
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "LocalBusiness",
+     "name": "Bang Chak Market",
+     "url": "https://mickeykit8-spec.github.io/bangchak/b/bang-chak-market/",
+     "description": "Cooked food, fruit and snacks; the neighbourhood's main market",
+     "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "About 1 minute from BTS exit 1",
+      "addressLocality": "Bang Chak, Phra Khanong",
+      "addressRegion": "Bangkok",
+      "postalCode": "10260",
+      "addressCountry": "TH"
+     },
+     "alternateName": "ตลาดบางจาก"
+    },
+    {
+     "@type": "BreadcrumbList",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://mickeykit8-spec.github.io/bangchak/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Businesses",
+       "item": "https://mickeykit8-spec.github.io/bangchak/businesses/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Bang Chak Market",
+       "item": "https://mickeykit8-spec.github.io/bangchak/b/bang-chak-market/"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "b/cheerio-piza/": {
+  "title": "Cheerio Piza, Soi Sukhumvit 95/1, Bang Chak",
+  "desc": "Pizza. No. 73, Soi 95/1, near BTS Bang Chak, Bangkok.",
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "Restaurant",
+     "name": "Cheerio Piza",
+     "url": "https://mickeykit8-spec.github.io/bangchak/b/cheerio-piza/",
+     "description": "Pizza",
+     "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "No. 73, Soi 95/1",
+      "addressLocality": "Bang Chak, Phra Khanong",
+      "addressRegion": "Bangkok",
+      "postalCode": "10260",
+      "addressCountry": "TH"
+     },
+     "telephone": "+66 81 909 2350"
+    },
+    {
+     "@type": "BreadcrumbList",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://mickeykit8-spec.github.io/bangchak/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Businesses",
+       "item": "https://mickeykit8-spec.github.io/bangchak/businesses/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Cheerio Piza",
+       "item": "https://mickeykit8-spec.github.io/bangchak/b/cheerio-piza/"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "b/familymart/": {
+  "title": "FamilyMart (แฟมิลี่มาร์ท), Soi Sukhumvit 95/1, Bang Chak",
+  "desc": "Convenience store; also a Kasikorn Bank agent for basic banking. 2363–2365 Sukhumvit Rd, at the soi mouth, near BTS Bang Chak, Bangkok.",
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "ConvenienceStore",
+     "name": "FamilyMart",
+     "url": "https://mickeykit8-spec.github.io/bangchak/b/familymart/",
+     "description": "Convenience store; also a Kasikorn Bank agent for basic banking",
+     "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "2363–2365 Sukhumvit Rd, at the soi mouth",
+      "addressLocality": "Bang Chak, Phra Khanong",
+      "addressRegion": "Bangkok",
+      "postalCode": "10260",
+      "addressCountry": "TH"
+     },
+     "alternateName": "แฟมิลี่มาร์ท"
+    },
+    {
+     "@type": "BreadcrumbList",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://mickeykit8-spec.github.io/bangchak/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Businesses",
+       "item": "https://mickeykit8-spec.github.io/bangchak/businesses/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "FamilyMart",
+       "item": "https://mickeykit8-spec.github.io/bangchak/b/familymart/"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "b/gelato-agency/": {
+  "title": "Gelato Agency, Soi Sukhumvit 95/1, Bang Chak",
+  "desc": "Gelato churned at the bar, with Thai-dessert and fruit flavours. 2345 Soi Sukhumvit 95, near BTS Bang Chak, Bangkok.",
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "CafeOrCoffeeShop",
+     "name": "Gelato Agency",
+     "url": "https://mickeykit8-spec.github.io/bangchak/b/gelato-agency/",
+     "description": "Gelato churned at the bar, with Thai-dessert and fruit flavours",
+     "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "2345 Soi Sukhumvit 95",
+      "addressLocality": "Bang Chak, Phra Khanong",
+      "addressRegion": "Bangkok",
+      "postalCode": "10260",
+      "addressCountry": "TH"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://mickeykit8-spec.github.io/bangchak/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Businesses",
+       "item": "https://mickeykit8-spec.github.io/bangchak/businesses/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Gelato Agency",
+       "item": "https://mickeykit8-spec.github.io/bangchak/b/gelato-agency/"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "b/hostel-24/": {
+  "title": "Hostel 24 Backpackers, Soi Sukhumvit 95/1, Bang Chak",
+  "desc": "Budget hostel. No. 50, Soi 95/1, near BTS Bang Chak, Bangkok.",
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "LodgingBusiness",
+     "name": "Hostel 24 Backpackers",
+     "url": "https://mickeykit8-spec.github.io/bangchak/b/hostel-24/",
+     "description": "Budget hostel",
+     "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "No. 50, Soi 95/1",
+      "addressLocality": "Bang Chak, Phra Khanong",
+      "addressRegion": "Bangkok",
+      "postalCode": "10260",
+      "addressCountry": "TH"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://mickeykit8-spec.github.io/bangchak/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Businesses",
+       "item": "https://mickeykit8-spec.github.io/bangchak/businesses/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Hostel 24 Backpackers",
+       "item": "https://mickeykit8-spec.github.io/bangchak/b/hostel-24/"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "b/ministry-of-roasters/": {
+  "title": "Ministry of Roasters (กระทรวงการคั่ว), Soi Sukhumvit 95/1, Bang Chak",
+  "desc": "Coffee roaster and bakery. Bang Chak area (exact soi to confirm), near BTS Bang Chak, Bangkok.",
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "CafeOrCoffeeShop",
+     "name": "Ministry of Roasters",
+     "url": "https://mickeykit8-spec.github.io/bangchak/b/ministry-of-roasters/",
+     "description": "Coffee roaster and bakery",
+     "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Bang Chak area (exact soi to confirm)",
+      "addressLocality": "Bang Chak, Phra Khanong",
+      "addressRegion": "Bangkok",
+      "postalCode": "10260",
+      "addressCountry": "TH"
+     },
+     "alternateName": "กระทรวงการคั่ว"
+    },
+    {
+     "@type": "BreadcrumbList",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://mickeykit8-spec.github.io/bangchak/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Businesses",
+       "item": "https://mickeykit8-spec.github.io/bangchak/businesses/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Ministry of Roasters",
+       "item": "https://mickeykit8-spec.github.io/bangchak/b/ministry-of-roasters/"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "b/phudit/": {
+  "title": "Phudit (ขนมจีนน้ำยาปูภูดิศ), Soi Sukhumvit 95/1, Bang Chak",
+  "desc": "Khanom jeen rice noodles with crab and coconut curries. No. 120, Soi 95/1, near BTS Bang Chak, Bangkok.",
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "Restaurant",
+     "name": "Phudit",
+     "url": "https://mickeykit8-spec.github.io/bangchak/b/phudit/",
+     "description": "Khanom jeen rice noodles with crab and coconut curries",
+     "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "No. 120, Soi 95/1",
+      "addressLocality": "Bang Chak, Phra Khanong",
+      "addressRegion": "Bangkok",
+      "postalCode": "10260",
+      "addressCountry": "TH"
+     },
+     "alternateName": "ขนมจีนน้ำยาปูภูดิศ",
+     "telephone": "+66 91 556 5222"
+    },
+    {
+     "@type": "BreadcrumbList",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://mickeykit8-spec.github.io/bangchak/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Businesses",
+       "item": "https://mickeykit8-spec.github.io/bangchak/businesses/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Phudit",
+       "item": "https://mickeykit8-spec.github.io/bangchak/b/phudit/"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "b/rosdee/": {
+  "title": "Rosdee Restaurant (รสดี), Soi Sukhumvit 95/1, Bang Chak",
+  "desc": "Hainanese roast duck and stir-fried pork noodles; a long-running local favourite. Corner of Soi 95/1 and Sukhumvit Rd, near BTS Bang Chak, Bangkok.",
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "Restaurant",
+     "name": "Rosdee Restaurant",
+     "url": "https://mickeykit8-spec.github.io/bangchak/b/rosdee/",
+     "description": "Hainanese roast duck and stir-fried pork noodles; a long-running local favourite",
+     "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Corner of Soi 95/1 and Sukhumvit Rd",
+      "addressLocality": "Bang Chak, Phra Khanong",
+      "addressRegion": "Bangkok",
+      "postalCode": "10260",
+      "addressCountry": "TH"
+     },
+     "alternateName": "รสดี",
+     "telephone": "+66 2 331 1375"
+    },
+    {
+     "@type": "BreadcrumbList",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://mickeykit8-spec.github.io/bangchak/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Businesses",
+       "item": "https://mickeykit8-spec.github.io/bangchak/businesses/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Rosdee Restaurant",
+       "item": "https://mickeykit8-spec.github.io/bangchak/b/rosdee/"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "b/ta-lam/": {
+  "title": "Southern Curry Ta Lam (แกงใต้ตาหลำ), Soi Sukhumvit 95/1, Bang Chak",
+  "desc": "Southern Thai curries over rice. Soi 95, on the corner of the first side lane, near BTS Bang Chak, Bangkok.",
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "Restaurant",
+     "name": "Southern Curry Ta Lam",
+     "url": "https://mickeykit8-spec.github.io/bangchak/b/ta-lam/",
+     "description": "Southern Thai curries over rice",
+     "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Soi 95, on the corner of the first side lane",
+      "addressLocality": "Bang Chak, Phra Khanong",
+      "addressRegion": "Bangkok",
+      "postalCode": "10260",
+      "addressCountry": "TH"
+     },
+     "alternateName": "แกงใต้ตาหลำ"
+    },
+    {
+     "@type": "BreadcrumbList",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://mickeykit8-spec.github.io/bangchak/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Businesses",
+       "item": "https://mickeykit8-spec.github.io/bangchak/businesses/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Southern Curry Ta Lam",
+       "item": "https://mickeykit8-spec.github.io/bangchak/b/ta-lam/"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "b/thaithong-73/": {
+  "title": "Thaithong 73, Soi Sukhumvit 95/1, Bang Chak",
+  "desc": "Whole loft shophouse for groups, sleeps 8; run by the makers of this guide. Soi 95/1, about 150 m from the BTS, near BTS Bang Chak, Bangkok.",
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "LodgingBusiness",
+     "name": "Thaithong 73",
+     "url": "https://mickeykit8-spec.github.io/bangchak/b/thaithong-73/",
+     "description": "Whole loft shophouse for groups, sleeps 8; run by the makers of this guide",
+     "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Soi 95/1, about 150 m from the BTS",
+      "addressLocality": "Bang Chak, Phra Khanong",
+      "addressRegion": "Bangkok",
+      "postalCode": "10260",
+      "addressCountry": "TH"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://mickeykit8-spec.github.io/bangchak/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Businesses",
+       "item": "https://mickeykit8-spec.github.io/bangchak/businesses/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Thaithong 73",
+       "item": "https://mickeykit8-spec.github.io/bangchak/b/thaithong-73/"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "blogs/": {
+  "title": "Blogs — Soi Sukhumvit 95/1 guide",
+  "desc": "Longer pieces on living and staying in Bang Chak. The first three are being written now.",
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "BreadcrumbList",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://mickeykit8-spec.github.io/bangchak/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Blogs",
+       "item": "https://mickeykit8-spec.github.io/bangchak/blogs/"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "businesses/": {
+  "title": "Businesses — Soi Sukhumvit 95/1 guide",
+  "desc": "All the places in this guide, on Soi 95/1 and just around the corner. Filter by type, search by name, or sort by column.",
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "BreadcrumbList",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://mickeykit8-spec.github.io/bangchak/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Businesses",
+       "item": "https://mickeykit8-spec.github.io/bangchak/businesses/"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "essentials/": {
+  "title": "Essentials near Soi 95/1 — BTS Bang Chak",
+  "desc": "What you need in your first hour. The FamilyMart at the soi mouth also handles basic Kasikorn Bank services.",
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "BreadcrumbList",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://mickeykit8-spec.github.io/bangchak/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Essentials near Soi 95/1",
+       "item": "https://mickeykit8-spec.github.io/bangchak/essentials/"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "food/": {
+  "title": "Where to eat on and around Soi 95/1 — BTS Bang Chak",
+  "desc": "Restaurants and cafés on the soi and the next one over. Most are lunch-and-early-dinner places that close by 21:00.",
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "BreadcrumbList",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://mickeykit8-spec.github.io/bangchak/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Where to eat on and around Soi 95/1",
+       "item": "https://mickeykit8-spec.github.io/bangchak/food/"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "getting-here/": {
+  "title": "Getting to Soi Sukhumvit 95/1 — BTS Bang Chak",
+  "desc": "Soi 95/1 starts at BTS Bang Chak, on the Sukhumvit Line between On Nut and Punnawithi.",
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "BreadcrumbList",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://mickeykit8-spec.github.io/bangchak/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Getting to Soi Sukhumvit 95/1",
+       "item": "https://mickeykit8-spec.github.io/bangchak/getting-here/"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "guide/": {
+  "title": "Guide — Soi Sukhumvit 95/1 guide",
+  "desc": "Eight short pages answering what visitors actually ask: where to sleep, what to eat, where the essentials are and how to get here.",
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "BreadcrumbList",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://mickeykit8-spec.github.io/bangchak/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Guide",
+       "item": "https://mickeykit8-spec.github.io/bangchak/guide/"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "": {
+  "title": "Soi Sukhumvit 95/1 guide: stay, eat and get around near BTS Bang Chak",
+  "desc": "Local guide to Soi Sukhumvit 95/1 (ซอยสุขุมวิท 95/1) at BTS Bang Chak, Bangkok: where to stay, what to eat, street food, essentials and how to get here from the airport.",
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebSite",
+     "name": "Bangchak — a guide to Soi Sukhumvit 95/1",
+     "url": "https://mickeykit8-spec.github.io/bangchak/",
+     "inLanguage": [
+      "en",
+      "th"
+     ]
+    },
+    {
+     "@type": "Place",
+     "name": "Soi Sukhumvit 95/1",
+     "alternateName": "ซอยสุขุมวิท 95/1",
+     "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Soi Sukhumvit 95/1",
+      "addressLocality": "Bang Chak, Phra Khanong",
+      "addressRegion": "Bangkok",
+      "postalCode": "10260",
+      "addressCountry": "TH"
+     },
+     "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 13.6969,
+      "longitude": 100.6053
+     }
+    },
+    {
+     "@type": "FAQPage",
+     "mainEntity": [
+      {
+       "@type": "Question",
+       "name": "Which BTS station is closest to Soi Sukhumvit 95/1?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "BTS Bang Chak (E10) on the Sukhumvit Line. The soi starts beside the station."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "How far is Soi Sukhumvit 95/1 from Suvarnabhumi Airport?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "About 15 km. Take a taxi or Grab, or the Airport Rail Link to Phaya Thai and the BTS Sukhumvit Line east to Bang Chak."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Is there a market near BTS Bang Chak?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Bang Chak Market is about a minute's walk from BTS exit 1."
+       }
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "local-shops/": {
+  "title": "Local shops on Soi 95/1 — BTS Bang Chak",
+  "desc": "Small shops along Soi 95/1 and the stretch of Sukhumvit Road by the station.",
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "BreadcrumbList",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://mickeykit8-spec.github.io/bangchak/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Local shops on Soi 95/1",
+       "item": "https://mickeykit8-spec.github.io/bangchak/local-shops/"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "map/": {
+  "title": "Map — Soi Sukhumvit 95/1 guide",
+  "desc": "Numbered pins match the directory. Filled pins are on Soi 95/1 or at its mouth; the rest are a short walk away.",
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "BreadcrumbList",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://mickeykit8-spec.github.io/bangchak/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Map",
+       "item": "https://mickeykit8-spec.github.io/bangchak/map/"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "places-to-visit/": {
+  "title": "Places to visit near Bang Chak — BTS Bang Chak",
+  "desc": "Bang Chak is residential, so the sights are a short ride away. These are the ones worth the trip.",
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "BreadcrumbList",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://mickeykit8-spec.github.io/bangchak/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Places to visit near Bang Chak",
+       "item": "https://mickeykit8-spec.github.io/bangchak/places-to-visit/"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "stay/": {
+  "title": "Where to stay on Soi Sukhumvit 95/1 — BTS Bang Chak",
+  "desc": "Places to sleep on Soi 95/1, from hostel beds to a whole house for a group. All are a few minutes on foot from BTS Bang Chak.",
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "BreadcrumbList",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://mickeykit8-spec.github.io/bangchak/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Where to stay on Soi Sukhumvit 95/1",
+       "item": "https://mickeykit8-spec.github.io/bangchak/stay/"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "street-food/": {
+  "title": "Street food by BTS Bang Chak — BTS Bang Chak",
+  "desc": "Bang Chak is not a night-market district. The food is in the morning market by BTS exit 1 and the shophouse kitchens on the soi.",
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "BreadcrumbList",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://mickeykit8-spec.github.io/bangchak/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Street food by BTS Bang Chak",
+       "item": "https://mickeykit8-spec.github.io/bangchak/street-food/"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "submit/": {
+  "title": "List a business — Soi Sukhumvit 95/1 guide",
+  "desc": "Free for any shop, stall, café or stay on Soi 95/1 and the streets around it. We check each listing before it goes up.",
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "BreadcrumbList",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://mickeykit8-spec.github.io/bangchak/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "List a business",
+       "item": "https://mickeykit8-spec.github.io/bangchak/submit/"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "things-to-do/": {
+  "title": "Things to do around Bang Chak — BTS Bang Chak",
+  "desc": "A quiet neighbourhood with a few good reasons to linger: the morning market, a handful of cafés, and True Digital Park one stop east.",
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "BreadcrumbList",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://mickeykit8-spec.github.io/bangchak/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Things to do around Bang Chak",
+       "item": "https://mickeykit8-spec.github.io/bangchak/things-to-do/"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}
