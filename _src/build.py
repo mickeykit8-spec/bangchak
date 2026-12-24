@@ -4,7 +4,7 @@ import json, os, re, shutil, sys
 from html import escape as X
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
 from places import *
-import mapsvg, pages_text as PT
+import mapsvg, pages_text as PT, chars
 OUT = sys.argv[1] if len(sys.argv) > 1 else os.path.dirname(HERE)
 URL = 'https://mickeykit8-spec.github.io/bangchak/'
 DATE = '2026-12-23'
@@ -72,6 +72,7 @@ def head(h1, lead, colour, b, crumbs=(), lane=''):
     c = ''.join(f'<a href="{b}{u}">{X(t)}</a> / ' for u, t in (('', 'Home'),) + tuple(crumbs))
     return f'<div class="pg {colour}"><div class="in"><p class="crumb">{c}{h1}</p><h1>{h1}</h1><p class="lead">{lead}</p></div></div>{lane}'
 def sec(h, inner, lead='', cls='sec', id=''): return f'<section class="{cls}"{f" id={id}" if id else ""}><div class="in">{f"<h2>{h}</h2>" if h else ""}{f"<p class=lead>{lead}</p>" if lead else ""}{inner}</div></section>'
+def perch(h, ck, inner, id=''): return f'<section class="sec"{f" id={id}" if id else ""}><div class="in"><div class="hk"><h2>{h}</h2>{ck}</div>{inner}</div></section>'
 def ul(items): return f'<ul class="ds">{"".join(items)}</ul>'
 def next_up(b, *keys):
     d = dict(MENU); d['b/72-house/'] = 'Walk inside No. 72'; d['b/bang-chak-market/'] = 'Bang Chak Market'
@@ -96,14 +97,14 @@ def home():
     bi += f'<li>{st("Corner")}<h3>7-Eleven</h3><p class="h">{now(ESSENTIALS[0][5])}<span>24 hours</span></p></li>'
     faq = ''.join(f'<details><summary>{X(q)}</summary><p>{a}</p></details>' for q, a in PT.FAQ)
     ch = ''.join(f'<li><a href="{k}"><b>{t}</b><span>{PT.NEXT[k]}</span></a></li>' for k, t in MENU[2:11] if k != 'map/') + f'<li><a href="businesses/"><b>Businesses</b><span>{PT.NEXT["businesses/"]}</span></a></li>'
-    return f'''<div class="hero"><img src="assets/72/street.webp" alt="Shophouses on Soi Sukhumvit 95/1: a pale blue front, the white grille of No. 72 and a blue folding gate next door" width="1295" height="864" fetchpriority="high"><div class="sign"><h1><span lang="th">ซอยสุขุมวิท 95/1</span> <span class="en">Soi Sukhumvit 95/1</span></h1></div></div>
+    return f'''<div class="hero"><img src="assets/72/street.webp" alt="Shophouses on Soi Sukhumvit 95/1: a pale blue front, the white grille of No. 72 and a blue folding gate next door" width="1295" height="864" fetchpriority="high"><div class="sign">{chars.cat()}<h1><span lang="th">ซอยสุขุมวิท 95/1</span> <span class="en">Soi Sukhumvit 95/1</span></h1></div></div>
 <div class="in intro"><p>One Bangkok soi, door by door. Where to sleep, what to eat and what is open, from the steps of BTS Bang Chak to No. 120. Made by the people who run No. 72.</p><p class="live" hidden></p><div class="acts"><a class="btn" href="#walk">Walk the soi</a><a class="btn lt" href="#inside">Step inside No. 72</a></div></div>
 <section class="walk" id="walk" data-trail="{H([[round(a,1),round(c,1)] for a,c in trail])}"><div class="in head"><h2>From the train to No. 120</h2><p>310 metres, about four minutes. Scroll and the map walks with you. <a href="#now" style="color:#fff">Skip to what is open</a></p></div>
 <div class="stage">{svg}<span class="you"></span><p class="dist"><b>0 m</b><span>at BTS exit 1</span></p></div><ol class="steps">{steps}</ol></section>
 <section class="band sky" id="now"><div class="in board"><div><h2>On the soi right now</h2><p class="clock" hidden></p><p class="nopen"></p><p>Bangkok time, from hours listed online in {CHECK}. Small shops take days off without notice, so call ahead for anything you would cross town for.</p><button class="btn lt allh" type="button" hidden>Show all hours</button></div><ul class="ds" data-sort>{bi}</ul></div></section>
 <section class="band" id="inside"><div class="in"><h2>Open the gate and walk in</h2><p class="lead">Two of the shophouses on the soi are ours. Go through them room by room, from the front door to the roof, on your phone.</p>
 <div class="doors"><div><div class="door-h"><span class="pl">72</span><h3>72 House &amp; Cafe</h3></div>{gate('72', '', '72/cafe-door.webp', 'Looking into the café at No. 72 from the front door', 'Walk inside', 'Real photos, 17 stops')}<p class="door-n">Café, four rooms and a rooftop, built from the owner’s own photos. <a href="b/72-house/">See every room and how to book</a></p></div>
-<div><div class="door-h"><span class="pl">73</span><h3>Thaithong 73</h3></div>{gate('73', '', '73/door.webp', 'Computer drawing of the planned living room at No. 73, two storeys high with a loft', 'Walk the preview', 'Design preview, 12 stops')}<p class="door-n"><strong>Not furnished yet.</strong> The building is there. The rooms you see are drawings made from its measured floor plan. <a href="b/thaithong-73/">What is planned</a></p></div></div></div></section>
+<div><div class="door-h"><span class="pl">73</span><h3>Thaithong 73</h3></div>{gate('73', '', '73/door.webp', 'Computer drawing of the planned living room at No. 73, two storeys high with a loft', 'Walk the preview', 'Design preview, 12 stops')}<p class="door-n"><strong>Not furnished yet.</strong> The building is there. The rooms you see are drawings made from its measured floor plan. <a href="b/thaithong-73/#floors">Open it floor by floor</a></p></div></div></div></section>
 <section class="band"><div class="in"><h2>The whole stay, start to finish</h2><ul class="ch two">{ch}</ul></div></section>
 <section class="band cream"><div class="in"><h2>Questions people ask</h2><div class="faq">{faq}</div></div></section>'''
 
@@ -118,7 +119,7 @@ def WHEN(b):
 def food():
     b = '../'
     return head('Where to eat on and around Soi 95/1', 'Restaurants and cafés on the soi and the next one over. Most are lunch-and-early-dinner places that close by 21:00.', 'pink', b, lane=strip(b, ('rosdee', 'asa-matcha', '72-house', 'phudit'))) + \
-      WHEN(b) + sec('If you need', PT.NEED) + \
+      WHEN(b) + perch('If you need', chars.duck(), PT.NEED, 'need') + \
       sec('On the soi', ul([door(BY['rosdee'], b), row(STREET[0], st('95/1')), row(STREET[1], st('95/1')), row(STREET[2], st('95/1')), door(BY['phudit'], b)])) + \
       sec('In the market', ul([door(BY['bang-chak-market'], b), row(STREET[3], st('Market'))])) + \
       sec('Coffee and matcha', ul([door(BY['asa-matcha'], b), door(BY['72-house'], b)] + [row(r, plate_for(r[3])) for r in CAFES])) + \
@@ -154,7 +155,7 @@ def visit():
 def getting():
     b = '../'
     return head('Getting to Soi Sukhumvit 95/1', 'Soi 95/1 starts at BTS Bang Chak, on the Sukhumvit Line between On Nut and Punnawithi.', 'blue', b) + \
-      sec('From the platform to the soi', PT.WALK_IN + f'<p style="margin-top:22px"><a class="btn lt" href="{b}#walk">Walk it on the map</a></p>') + \
+      perch('From the platform to the soi', chars.dog(), PT.WALK_IN + f'<p style="margin-top:22px"><a class="btn lt" href="{b}#walk">Walk it on the map</a></p>') + \
       sec('Show this to a driver', '<div class="sign show"><p lang="th">กรุณาไปส่งที่ <span class="nb">ซอยสุขุมวิท 95/1</span><br>ใกล้บีทีเอสบางจาก <span class="nb">ทางออก 1</span><br>ปากซอยมีร้านรสดี</p><p class="en">Please take me to Soi Sukhumvit 95/1, near BTS Bang Chak exit 1. Rosdee restaurant is at the corner.</p></div>') + \
       sec('From the airports', PT.AIRPORT) + sec('Getting about once you are here', PT.ABOUT) + next_up(b, 'stay/', 'essentials/', 'map/', 'blogs/')
 def map_():
@@ -225,15 +226,12 @@ def house72(p, b):
      f'<section class="sec"><div class="in cols"><div><h2>Staying here</h2><p class="lead">The whole house sleeps 12 in four bedrooms. Book it on Airbnb, where guests rate it 4.92 from 12 reviews.</p><p style="margin-top:20px"><a class="btn" href="https://www.airbnb.com/h/72houseandcafe">Check dates on Airbnb</a></p><p class="src">Rating read on December 23, 2026.</p></div><dl class="facts"><div><dt>Beds</dt><dd>10 beds, 4 bathrooms</dd></div><div><dt>Times</dt><dd>Check in from 15:00 by yourself, out by 12:00. Two nights minimum</dd></div><div><dt>Has</dt><dd>Fast Wi-Fi, washing machine, kitchen with a portable electric stove, one parking spot</dd></div><div><dt>Know first</dt><dd>Stairs only, no lift. No dryer, no oven. Not suitable for small children</dd></div></dl></div></section>' + \
      f'<section class="band cream"><div class="in cols" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))"><div><h2>Already booked?</h2><p class="lead">Take exit 1 and look for the white window grille, about three minutes in. You let yourself in from 15:00. For your arrival details, bags or a late landing, write in your Airbnb chat.</p><p style="margin-top:18px"><a class="btn lt" href="{b}getting-here/">Directions from the station</a></p><div class="sign show"><p lang="th">กรุณาไปส่งที่ <span class="nb">บ้านเลขที่ 72</span><br><span class="nb">ซอยสุขุมวิท 95/1</span></p><p class="en">Please take me to No. 72, Soi Sukhumvit 95/1.</p></div></div><div><h2>Coming with a toddler or grandparents?</h2><p class="lead">Think twice. There is no lift, and we do not recommend the house for small children. The fewest stairs are to the room on floor 1.5, which is half a floor up and shares the bathroom on the ground floor. Everything else is on floor 2 or higher.</p></div></div></section>' + \
      f'<section class="sec" id="rooms-72"><div class="in"><h2 style="margin-bottom:28px">Floor by floor</h2>{floors}<p class="src"><strong>Run by the people who make this guide.</strong></p></div></section>' + sec('Eat nearby', ul([door(BY[k], b) for k in ('rosdee', 'asa-matcha', 'phudit', 'bang-chak-market')]))
-def cut73():
-    F = [(0, 118, '#d9d3c7', 'G', 'Living room, dining, kitchen, bathroom 1'), (118, 0, '', '', ''),]
-    rows = [('4', 'Hang-out space, later', '#e8c8c2'), ('3', 'Bedrooms 2 and 3, a queen in each', '#a9bdd8'), ('2', 'Bedroom 1, queen and two singles, bathroom 2', '#cfdbea'), ('1.5', 'Loft lounge', '#efe9cf'), ('G', 'Living room, dining, kitchen, bathroom 1', '#d8dee3')]
-    o = []; y = 14
-    for n, t, c in rows:
-        if n == '1.5':   # the loft covers the back half; the front stays open to the ceiling
-            o.append(f'<path d="M20 {y}h400v124h-400z" fill="#d8dee3"/><rect x="20" y="{y}" width="215" height="56" fill="{c}"/><path d="M20 {y+56}h215" stroke="#10222e" stroke-width="3"/><text x="34" y="{y+33}" font-size="15"><tspan font-weight="600">1.5</tspan>  Loft lounge</text><text x="34" y="{y+80}" font-size="15"><tspan font-weight="600">G</tspan>  Dining, kitchen,</text><text x="54" y="{y+100}" font-size="15">bathroom 1</text><text x="262" y="{y+62}" font-size="15">Living room, open</text><text x="262" y="{y+82}" font-size="15">two storeys up</text>'); y += 124; break
-        o.append(f'<rect x="20" y="{y}" width="400" height="60" fill="{c}"/><path d="M20 {y+60}h400" stroke="#10222e" stroke-width="3"/><text x="34" y="{y+36}" font-size="15"><tspan font-weight="600">{n}</tspan>  {t}</text>'); y += 60
-    return f'<svg class="cut" viewBox="0 0 440 356" role="img" aria-label="Side view of the planned house: ground floor and loft at the bottom, bedrooms on floors 2 and 3, hang-out space on floor 4">{"".join(o)}<rect x="20" y="14" width="400" height="{y-14}" fill="none" stroke="#10222e" stroke-width="3"/><text x="20" y="{y+22}" font-size="14">Back</text><text x="420" y="{y+22}" font-size="14" text-anchor="end">Street</text></svg>'
+XP = (('g', 'G', 'living', 'Living and kitchen', 'With bathroom 1 and the washing machine at the back', 0), ('1-5', '1.5', 'loft', 'Loft lounge', 'Looks down over the living room', 2.7), ('2', '2', 'bed1', 'Bedroom 1', 'A queen and two singles, and bathroom 2', 5.7), ('3', '3', 'bed2', 'Bedrooms 2 and 3', 'A queen in each. No bathroom up here', 8.8), ('4', '4', 'top', 'Hang-out space', 'For later. Empty at first', 11.9))
+def open73(b):
+    """The house opens floor by floor. Layers are drawn from the walk model (metres * .0678 = share of the drawing's width). Without script or motion it shows open."""
+    im = ''.join(f'<img src="{b}assets/73/floors/{f}.webp" alt="" width="1295" height="870" loading="lazy" style="--o:{m*.0678 + n*.136:.4f}" data-o="{m*.0678:.4f}">' for n, (f, _, _, _, _, m) in enumerate(XP))
+    la = ''.join(f'<li style="--o:{m*.0678 + n*.136:.4f}"{"" if n else ' class="gr"'}><button type="button" data-tour="73" data-start="{s}"><span class="pl st">{l}</span><span><b>{t}</b><small>{d}</small></span></button></li>' for n, (_, l, s, t, d, m) in reversed(list(enumerate(XP))))
+    return f'''<section class="xp" id="floors"><div class="xp-s"><div class="xp-h"><p><span class="tag">Design preview, not furnished yet</span></p><h2>Open the house, floor by floor</h2><p class="xp-t">Drawn from the measured floor plan. <span class="xp-m">Keep scrolling and it opens, top floor first. </span>Tap a floor to walk into it.</p></div><div class="xp-b"><div class="xp-i" role="img" aria-label="Cutaway drawing of the planned house with its five levels lifted apart: living room, dining and kitchen at the bottom, then the loft lounge, bedroom 1, bedrooms 2 and 3, and an open top floor">{im}</div><ol class="xp-l">{la}</ol></div></div></section>'''
 def house73(p, b):
     P = lambda n, a: pic(b, '73', n, a, w=1280, h=800)
     f = lambda lv, h, t, ph: f'<div class="flr"><div><p class="lv">{lv}</p><h3>{h}</h3><p style="margin-top:10px">{t}</p></div>{"<div class=ph>"+ph+"</div>" if ph else ""}</div>'
@@ -244,11 +242,11 @@ def house73(p, b):
      f('Floor 3', 'Bedrooms 2 and 3', 'A queen in each. You reach the street-side room through the other one, and the bathroom is one floor down.', ''),
      f('Floor 4', 'Hang-out space, later', 'The top floor stays empty at first. The idea is floor cushions, a low table and fans.', '')])
     return head('Thaithong 73', 'A whole loft shophouse for groups, planned for 8 guests. This is our own place. It is not furnished yet and not open for booking.', 'pink', b, (('businesses/', 'Businesses'),)) + \
-     f'<section class="sec"><div class="in big-gate"><p style="margin-bottom:14px"><span class="tag">Design preview, not real photos</span></p>{gate("73", b, "73/door.webp", "Computer drawing of the planned living room, two storeys high with a loft", "Walk the preview", "12 stops, drawn from the floor plan")}<p class="src">The rooms are drawn to the measured floor plan. Ceiling heights are our estimate, and the furniture and colours will change. Real photos will replace this when the house is ready.</p></div></section>' + \
-     f'<section class="sec"><div class="in cols"><div><h2>What is planned</h2><p class="lead">Three bedrooms, two bathrooms and a living room two storeys high a few steps from our café at No. 72. Bare concrete, warm wood and mid-century shapes.</p><div style="height:26px"></div>{facts(p, [("Sleeps", "8, in two queens on floor 3, and a queen and two singles on floor 2"), ("Bathrooms", "2, on the ground floor and floor 2. None on floor 3"), ("Width", "3.8 m"), ("Stairs", "Yes, and no lift")])}</div><div>{cut73()}</div></div></section>' + \
+     f'<section class="sec"><div class="in big-gate"><p style="margin-bottom:14px"><span class="tag">Design preview, not real photos</span></p>{gate("73", b, "73/door.webp", "Computer drawing of the planned living room, two storeys high with a loft", "Walk the preview", "12 stops, drawn from the floor plan")}<p class="src">The rooms are drawn to the measured floor plan. Ceiling heights are our estimate, and the furniture and colours will change. Real photos will replace this when the house is ready.</p></div></section>' + open73(b) + \
+     f'<section class="sec"><div class="in cols"><div><h2>What is planned</h2><p class="lead">Three bedrooms, two bathrooms and a living room two storeys high a few steps from our café at No. 72. Bare concrete, warm wood and mid-century shapes.</p></div><div>{facts(p, [("Sleeps", "8, in two queens on floor 3, and a queen and two singles on floor 2"), ("Bathrooms", "2, on the ground floor and floor 2. None on floor 3"), ("Width", "3.8 m"), ("Stairs", "Yes, and no lift")])}</div></div></section>' + \
      f'<section class="sec" id="rooms-73"><div class="in"><h2 style="margin-bottom:28px">The plan in pictures</h2>{floors}<p class="src">These pictures are drawings, not photos. The other rooms are in the walk above. <strong>Run by the people who make this guide.</strong></p></div></section>' + \
      f'<section class="band sky"><div class="in"><h2>Need a house for a group now?</h2><p class="lead">72 House &amp; Cafe, a few steps away, is open and sleeps 12.</p><p style="margin-top:20px"><a class="btn" href="{b}b/72-house/">See No. 72</a></p><p style="margin-top:20px">To hear when No. 73 opens, call us at No. 72 on 063 187 9655.</p></div></section>'
-def e404(b): return head('No door at this number', 'The page has moved or never existed. The soi is still here.', 'sky', b) + next_up(b, 'food/', 'stay/', 'map/', 'businesses/')
+def e404(b): return head('No door at this number', 'The page has moved or never existed. The soi is still here.', 'sky', b).replace('</div></div>', chars.gecko() + '</div></div>', 1) + next_up(b, 'food/', 'stay/', 'map/', 'businesses/')
 
 PAGES = {'': home, 'th/': thai, 'food/': food, 'street-food/': street_food, 'stay/': stay, 'essentials/': essentials, 'local-shops/': local_shops, 'things-to-do/': things, 'places-to-visit/': visit, 'getting-here/': getting, 'map/': map_, 'businesses/': businesses, 'guide/': guide, 'submit/': submit, 'blogs/': blogs}
 for k in PT.POSTS: PAGES[f'blogs/{k}/'] = (lambda k=k: post(k))

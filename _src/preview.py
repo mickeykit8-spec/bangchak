@@ -20,21 +20,21 @@ def fix(h, key):
         assert p in KEYS, (key, u)
         return f'href="#{rid(p)}{"~"+a if a else ""}"'
     return re.sub(r'href="([^"]*)"', lk, h)
-pages = ''.join(f'<div data-page="{rid(k)}" {"lang=th " if k == "th/" else ""}data-title="{B.X(B.meta(k)[0])}"{"" if k == "" else " hidden"}>{fix(fn(), k)}</div>' for k, fn in B.PAGES.items())
+pages = ''.join(f'<div data-page="{rid(k)}" {"lang=th " if k == "th/" else ""}data-title="{B.X(B.meta(k)[0] if k in B.PAGES else "Page not found")}"{"" if k == "" else " hidden"}>{fix(fn(), k)}</div>' for k, fn in list(B.PAGES.items()) + [('404/', lambda: B.e404('../'))])
 css = open(B.HERE + '/fonts.css').read().replace('url(fonts/', 'url(assets/fonts/') + open(B.HERE + '/site.css').read()
 js = open(f'{R}/assets/js/site.js').read()
 route = '''(function(){function go(){var h=decodeURIComponent(location.hash.slice(1)),p=h.split('~'),n=document.querySelector('[data-page="'+(p[0]||'home')+'"]')||document.querySelector('[data-page="home"]');document.querySelectorAll('[data-page]').forEach(function(d){d.hidden=d!==n});document.title=n.dataset.title;document.querySelectorAll('.top nav a').forEach(function(a){a.getAttribute('href')==='#'+(p[0]||'home')?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current')});document.querySelectorAll('.menu').forEach(function(m){m.open=false});var t=p[1]&&n.querySelector('#'+CSS.escape(p[1]));if(t)t.scrollIntoView();else scrollTo(0,0);dispatchEvent(new Event('resize'))}
 document.addEventListener('click',function(e){var a=e.target.closest('a[href^="#"]');if(!a||a.classList.contains('skip'))return;if(a.getAttribute('href')===location.hash){e.preventDefault();go()}});addEventListener('hashchange',go);go()})();'''
-bar = '<p class="pv">Private preview. The live guide has not changed.</p>'
-css += '.pv{margin:0;padding:9px var(--pad);background:var(--ink);color:#fff;font-size:15.5px;max-width:none}'
-T = 'Bangchak guide redesign, preview'
+bar = '<p class="pv">Private preview 2. The live guide has not changed. New here: <a href="#b-thaithong-73~floors">No. 73 opens floor by floor</a>, and four soi characters: <a href="#home">cat</a>, <a href="#food~need">duck</a>, <a href="#getting-here">dog</a>, <a href="#404">gecko</a></p>'
+css += '.pv{margin:0;padding:9px var(--pad);background:var(--ink);color:#fff;font-size:15.5px;max-width:none}.pv a{color:#fff;display:inline-block;padding-block:4px}'
+T = 'Bangchak guide, preview 2'
 HOT = '<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener(\'DOMContentLoaded\',r)).then(()=>document.querySelectorAll(\'input,textarea,select\').forEach(e=>{was[e.id]=v(e)}));let n=0;for(const x of[\'keydown\',\'pointerdown\'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener(\'input\',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b){e.value=b;for(const x of[\'input\',\'change\'])e.dispatchEvent(new Event(x,{bubbles:true}))}})})</script>'
 html = f'''<!DOCTYPE html>
 <html lang="en" data-base="">
 <head>
 <meta charset="utf-8">
 <title>{T}</title>
-<meta name="claude:search" content="Private preview of a redesigned neighbourhood guide to one Bangkok lane, Soi Sukhumvit 95/1 by BTS Bang Chak. Street-sign look, a map that walks with you as you scroll, opening hours, and two houses you can walk through in 3D.">
+<meta name="claude:search" content="Private preview of a redesigned neighbourhood guide to one Bangkok lane, Soi Sukhumvit 95/1 by BTS Bang Chak. Street-sign look, a map that walks with you as you scroll, opening hours, two houses you can walk through in 3D, one that opens floor by floor, and a small cast of drawn soi characters.">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <style>{css}</style>
 </head>

@@ -54,6 +54,32 @@
     calm.addEventListener('change', set); addEventListener('scroll', ask, { passive: true }); addEventListener('resize', () => { last = -1; ask(); }); addEventListener('pageshown', () => { last = -1; ask(); }); set();
   });
 
+  /* The planned house opens floor by floor: the top floor lifts first, then the next one down */
+  $('.xp').forEach(x => {
+    const st = x.querySelector('.xp-s'), box = x.querySelector('.xp-b'), head = x.querySelector('.xp-h'), im = $('.xp-i img', x), li = $('.xp-l li', x).reverse(), o = im.map(i => +i.dataset.o), F = 870 / 1295, GAP = .136, n = im.length; let raf = 0, last = -1;
+    const c1 = v => Math.max(0, Math.min(1, v)), ez = t => t * t * (3 - 2 * t);
+    function draw() {
+      raf = 0; if (!x.classList.contains('on')) return;
+      const r = x.getBoundingClientRect(), vh = st.clientHeight, vw = st.clientWidth; if (!vw || r.bottom < -50 || r.top > innerHeight + 50) return;
+      const p = c1((65 - r.top) / (r.height - vh)), key = p.toFixed(4) + vw + vh; if (key === last) return; last = key;
+      /* gap[i] is the space under floor i; the top gap opens first */
+      const gap = im.map((_, i) => i ? ez(c1((p - .05 - (n - 1 - i) * .19) / .22)) : 0); let s = 0; const y = im.map((_, i) => o[i] + (s += gap[i]) * GAP);
+      const phone = innerWidth <= 760, tall = phone || matchMedia('(max-width:1024px) and (orientation:portrait)').matches, pad = tall ? head.offsetTop + head.offsetHeight + 12 : 28, room = vh - pad - (phone ? 14 : 28), top = y[n - 1] + F, W0 = Math.min(phone ? vw - 2 * head.offsetLeft : vw * .52, room / (o[n - 1] + F)), W = Math.min(W0, room / top);
+      const X = phone ? Math.max(6, (vw - W - 80) / 2) : Math.min(vw * .75 - W / 2, vw - W - 14), Y = pad + (room - W * top) / 2 + W * (top - F);
+      box.style.setProperty('--w', W0 + 'px');
+      im.forEach((e, i) => { e.style.transform = 'translate3d(' + X.toFixed(1) + 'px,' + (Y - y[i] * W).toFixed(1) + 'px,0) scale(' + (W / W0).toFixed(4) + ')'; });
+      li.forEach((e, i) => { const on = i ? gap[i] > .45 : gap[1] > .8; e.classList.toggle('shown', on); e.style.transform = phone ? 'translate(' + Math.min(vw - 10, X + W + 50).toFixed(1) + 'px,' + (Y - y[i] * W + W * F * (i ? .2 : .88)).toFixed(1) + 'px) translate(-100%,-50%)' : 'translate(' + (X - 34).toFixed(1) + 'px,' + (Y - y[i] * W + W * F * .52).toFixed(1) + 'px) translate(-100%,-50%)'; });
+    }
+    const ask = () => { if (!raf) raf = requestAnimationFrame(draw); };
+    /* on a phone held sideways there is no height to open into, so the open house is shown as it is */
+    const set = () => { const on = !calm.matches && innerHeight >= 480; x.classList.toggle('on', on); last = -1; if (!on) { im.concat(li).forEach(e => { e.style.transform = ''; }); box.style.removeProperty('--w'); } ask(); };
+    calm.addEventListener('change', set); addEventListener('scroll', ask, { passive: true }); addEventListener('resize', () => (!calm.matches && innerHeight >= 480) === x.classList.contains('on') ? ask() : set()); set();
+  });
+
+  /* The soi's cast: a few seconds of movement when they come into view, once more on a tap, then still */
+  if (window.IntersectionObserver) { const seen = new IntersectionObserver(l => l.forEach(e => { if (e.isIntersecting) { e.target.classList.add('go'); seen.unobserve(e.target); } }), { threshold: .6 }); $('.ck').forEach(c => seen.observe(c)); }
+  $('.ck').forEach(c => c.addEventListener('click', () => { c.classList.remove('go', 'hop'); c.getBoundingClientRect(); c.classList.add('go', 'hop'); }));
+
   /* Walk inside: the gate opens, then the 3D code loads. Nothing heavy loads before the tap. */
   const got = {}; const script = u => got[u] || (got[u] = new Promise((ok, no) => { const s = document.createElement('script'); s.src = u; s.onload = ok; s.onerror = () => { delete got[u]; no(); }; document.head.append(s); }));
   const webgl = () => { try { const c = document.createElement('canvas'); return !!(c.getContext('webgl2') || c.getContext('webgl')); } catch (e) { return false; } };
